@@ -2,6 +2,20 @@
 
 A real-time multimodal transport information system covering bus, rail, and road networks across Lancashire. Built as part of SCC200 at Lancaster University.
 
+## Team and my part
+
+Built by a student team for SCC200 at Lancaster University (February to April 2026).
+
+**My part** (Marvellous Olushola, [@M-a-k-l-o-v](https://github.com/M-a-k-l-o-v)):
+
+- **Backend** (`code/Database`): Express, Prisma and PostgreSQL. I designed the normalised transport schema and its migrations, and built ingestion for live bus positions (SIRI-VM), rail departures and Network Rail STOMP train movements, plus bus timetable ingestion, reingestion and the database snapshot.
+- **Frontend redesign**, a major contribution: in April 2026 I revamped and redesigned the Next.js UI and connected it to the live backend.
+- **Backend tests** in `code/Database/Src/__tests__`, the Docker Compose setup, and the design documents in `design/`.
+
+**The rest of the team** built the AI delay predictor and route scoring in `Ai/` and brought its statistics into the app, refined the frontend through user evaluation (journey planner, search, departure boards and road signs), and wrote the final setup and run instructions. Thank you to them.
+
+---
+
 ## Architecture
 
 The project is split into two applications that run side by side:
